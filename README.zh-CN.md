@@ -8,13 +8,15 @@
 
 从扫描件到成片，在一个软件内完成
 
+## [官网 verso.eljagi.com](https://verso.eljagi.com/)
+
 [English](README.md) · 简体中文
 
-[**下载**](https://github.com/ELjagi623/Verso/releases/latest) · [官网](https://verso.eljagi.com/) · [使用手册（PDF）](https://verso.eljagi.com/manual/Verso-Manual-zh.pdf)
+[**下载**](https://github.com/ELjagi623/Verso/releases/latest) · [使用手册（PDF）](https://verso.eljagi.com/manual/Verso-Manual-zh.pdf)
 
 </div>
 
-![Verso 整卷界面，18 张照片已完成切帧与去色罩](images/roll.webp)
+[![Verso 整卷界面，18 张照片已完成切帧与去色罩](images/roll.webp)](https://verso.eljagi.com/)
 
 Verso 将整卷负片的扫描件处理为成片。导入、切帧、去色罩、除尘与导出由同一条工作流完成。目前为公测阶段，全部功能免费使用。
 
@@ -22,6 +24,8 @@ Verso 将整卷负片的扫描件处理为成片。导入、切帧、去色罩�
 > Verso 为闭源软件，本仓库仅提供安装包。
 
 ## 下载
+
+安装包可在官网 [**verso.eljagi.com**](https://verso.eljagi.com/) 或 [Releases](https://github.com/ELjagi623/Verso/releases/latest) 页面下载。
 
 | 系统 | 要求 | 安装包 |
 |---|---|---|

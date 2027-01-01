@@ -8,13 +8,15 @@
 
 From scan to finished photo in a single app
 
+## [verso.eljagi.com](https://verso.eljagi.com/en/)
+
 English · [简体中文](README.zh-CN.md)
 
-[**Download**](https://github.com/ELjagi623/Verso/releases/latest) · [Website](https://verso.eljagi.com/en/) · [User Guide (PDF)](https://verso.eljagi.com/manual/Verso-Manual-en.pdf)
+[**Download**](https://github.com/ELjagi623/Verso/releases/latest) · [User Guide (PDF)](https://verso.eljagi.com/manual/Verso-Manual-en.pdf)
 
 </div>
 
-![A roll of 18 photos in Verso, framed and converted](images/roll.webp)
+[![A roll of 18 photos in Verso, framed and converted](images/roll.webp)](https://verso.eljagi.com/en/)
 
 Verso turns a roll of scanned negatives into finished photos. Import, framing, conversion, dust removal and export all run in one workflow. Verso is in public beta and every feature is free to use.
 
@@ -22,6 +24,8 @@ Verso turns a roll of scanned negatives into finished photos. Import, framing, c
 > Verso is closed source. This repository provides the installers only.
 
 ## Download
+
+Installers are available on the official website, [**verso.eljagi.com**](https://verso.eljagi.com/en/), and on the [Releases](https://github.com/ELjagi623/Verso/releases/latest) page.
 
 | System | Requirements | Installer |
 |---|---|---|
